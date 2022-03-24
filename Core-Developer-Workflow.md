@@ -8,9 +8,11 @@ The foundation consists of 3 pillars:
 - DID Protocol and DID Wallet: for both developers and users, which provide secure and easy to use decentralized identity and asset management 
 - Blockchain Framework: for both developers and users, developers can build on any blockchain other than ArcBlock
 
-## Getting Started for Developers
+## Guide for Developers
 
-> Please ping me if anything is broken, stuck or not working.
+### The Basics
+
+> Please create issues in this repo if anything is broken, stuck or not working.
 
 1. Setup your local blocklet server: https://docs.arcblock.io/abtnode/en/introduction/abtnode-setup
 2. Setup your developer account at: https://test.store.blocklet.dev/ 
@@ -19,9 +21,13 @@ The foundation consists of 3 pillars:
 5. Bundle/upload/publish your first blocklet to https://test.store.blocklet.dev
 6. Share your blocklet link to us, so that we can install and play with your blocklet
 
-## Advanced Topics
+### Advanced Topics
 
 > Please come to following topics when the basics is smooth enough.
 
 - Developers can build blocklets for profits, you can checkout https://github.com/blocklet/payment-demo/blob/master/blocklet.yml for blocklet pricing and revenue splitting config
 - Developers can compose multiple blocklets into one and distribute that one as a new blocklet
+
+## Guide for Blocklet Users
+
+> TODO
