@@ -4,7 +4,7 @@ ArcBlock aims to provide the foundation for building, distributing, and deployin
 
 The foundation consists of 3 pillars:
 
-- Blocklet Framework: for developers, provide standard and developer-friendly toolbox for building decentralized applications, major parts of the toolbox: Blocklet Server, Blocklet CLI, Blocklet Store, Blocklet Launcher
+- Blocklet Framework: for developers, provide standard and developer-friendly toolbox for building decentralized applications, major parts of the toolbox: Blocklet Server, Blocklet Store, Blocklet Launcher
 - DID Protocol and DID Wallet: for both developers and users, which provide secure and easy to use decentralized identity and asset management 
 - Blockchain Framework: for both developers and users, developers can build on any blockchain other than ArcBlock
 
