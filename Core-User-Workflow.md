@@ -14,7 +14,7 @@ The foundation consists of 3 pillars:
 
 > Please create issues in this repo if anything is broken, stuck or not working.
 
-1. Setup your local blocklet server: https://docs.arcblock.io/abtnode/en/introduction/abtnode-setup
+1. Setup your local blocklet server: https://docs.arcblock.io/abtnode/en/introduction/etup
 2. Setup your developer account at: https://test.store.blocklet.dev/ 
 3. Setup your blocklet dev environment by running: `blocklet connect https://test.store.blocklet.dev` in your local shell
 4. Create your first blocklet with `blocklet create`, you can create a simple page if you know basics of javascript coding
